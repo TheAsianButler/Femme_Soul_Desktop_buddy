@@ -1,0 +1,5 @@
+﻿Pillow
+screeninfo
+pystray
+numpy
+sounddevice
